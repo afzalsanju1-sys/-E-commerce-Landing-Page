@@ -7,10 +7,10 @@ Landing page e-commerce interaktif untuk produk botol insulasi **Material Flask*
 ## Preview & Review Tampilan
 
 ### Hero & Konfigurasi Warna Cepat
-![Preview Material Flask Hero](./src/assets/images/material_flask_preview_1796749132046.jpg)
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/f3c7ff2c-c79e-41e1-a6c3-72e0a0d5e42e" />
 
 ### Thermal Comparison Slider & Configurator
-![Preview Material Flask Showcase](./src/assets/images/material_flask_showcase_1796749133531.jpg)
+![Uploading image.png…]()
 
 ---
 
