@@ -10,7 +10,7 @@ Landing page e-commerce interaktif untuk produk botol insulasi **Material Flask*
 <img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/f3c7ff2c-c79e-41e1-a6c3-72e0a0d5e42e" />
 
 ### Thermal Comparison Slider & Configurator
-![Uploading image.png…]()
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/65743463-b68f-4aff-af70-01c63493c465" />
 
 ---
 
